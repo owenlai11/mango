@@ -1,5 +1,5 @@
 // 離線功能：第一次開啟時把整個網頁存進手機，之後先用手機裡的版本。版本號由 build.py 填入。
-const VER = 'f2d1f1ff', CACHE = 'mango-' + VER, FILES = ['manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const VER = '827e052d', CACHE = 'mango-' + VER, FILES = ['manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const get = async u => { const r = await fetch(new Request(u, { cache: 'reload' })); if (!r.ok) throw Error(u + ' ' + r.status); return r; };
   const page = await get('./');
